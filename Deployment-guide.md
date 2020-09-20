@@ -4,6 +4,7 @@ To begin, you will need:
 * A Microsoft 365 subscription
 * A team with the users who will be sending Polls using this app. (You can add and remove team members later!)  
 * A copy of the Poll app GitHub repo (https://github.com/OfficeDev/microsoft-teams-poll-app)  
+* Install Node.js (using https://nodejs.org/en/download/) locally on your machine.
 
 
 # Step 1: Create your Poll app
@@ -56,3 +57,7 @@ If you want to update the existing Poll Teams app with latest functionality -
     
     **```npm run update-teams-app```**
 1. Your Poll app on Teams automatically gets updated to the latest version. 
+
+# Troubleshooting
+
+Please see our [Troubleshooting](Troubleshooting.md) page.
