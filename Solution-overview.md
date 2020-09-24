@@ -14,3 +14,5 @@ The app package contains the following -
 ## Poll App data storage 
 
 Your Microsoft 365 subscription is leveraged to store the data collected as part of the Poll app in form of Poll question & options, Poll responses and Poll results.
+
+Note: Poll app is currently not supported for customers with M365 billing region as Canada, South Africa and United Arab Emirates because of data residency issues.
