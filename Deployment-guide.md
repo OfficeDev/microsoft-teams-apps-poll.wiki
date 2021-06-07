@@ -162,4 +162,4 @@ To update existing Poll Teams app package -
 
 # Troubleshooting
 
-Please see our [Troubleshooting](Troubleshooting.md) page.
+Please see our [Troubleshooting](Troubleshooting) page.
